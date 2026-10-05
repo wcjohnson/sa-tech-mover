@@ -1,0 +1,18 @@
+{
+  "name": "sa-tech-mover",
+  "version": "1.0.0",
+  "title": "Space Age Tech Mover",
+  "author": "The LORD thy GOD",
+  "contact": "https://github.com/wcjohnson/sa-tech-mover",
+  "homepage": "https://github.com/wcjohnson/sa-tech-mover",
+  "description": "Adds startup options to move certain Space Age technologies to earlier points in the tech tree.",
+  "factorio_version": "2.1",
+  "dependencies": [ "base >= 2.1.0", "space-age >= 2.1.0" ],
+  "package": {
+    "git_publish_branch": "main",
+    "ignore": [ "crowdin.yml", "stylua.toml", "tests", "doc/**", "site/**", ".gitmodules", ".editorconfig" ],
+    "scripts": {
+    },
+    "sync_portal_details": true
+  }
+}

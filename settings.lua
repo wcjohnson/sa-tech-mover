@@ -1,0 +1,42 @@
+data:extend({
+	{
+		type = "string-setting",
+		name = "sa-tech-mover-advanced-combinators",
+		order = "1",
+		setting_type = "startup",
+		default_value = "Default",
+		allowed_values = { "Default", "Early" },
+	},
+	{
+		type = "string-setting",
+		name = "sa-tech-mover-cliff-explosives",
+		order = "2",
+		setting_type = "startup",
+		default_value = "Default",
+		allowed_values = { "Default", "Nauvis" },
+	},
+	{
+		type = "string-setting",
+		name = "sa-tech-mover-foundation",
+		order = "3",
+		setting_type = "startup",
+		default_value = "Default",
+		allowed_values = { "Default", "Space Science" },
+	},
+	{
+		type = "string-setting",
+		name = "sa-tech-mover-advanced-asteroid-processing",
+		order = "4",
+		setting_type = "startup",
+		default_value = "Default",
+		allowed_values = { "Default", "Space Science" },
+	},
+	{
+		type = "string-setting",
+		name = "sa-tech-mover-asteroid-reprocessing",
+		order = "5",
+		setting_type = "startup",
+		default_value = "Default",
+		allowed_values = { "Default", "Space Science" },
+	},
+})

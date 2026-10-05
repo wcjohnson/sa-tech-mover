@@ -1,0 +1,6 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: ????
+  Changes:
+    - Initial release of the mod.
+    - Support for moving Advanced Combinators, Cliff Explosives, Foundation, Asteroid Processing, and Asteroid Reprocessing to earlier points on the tech tree.
